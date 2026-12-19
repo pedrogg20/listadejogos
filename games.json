@@ -1,0 +1,101 @@
+[
+  {
+    "id": "gta-v-corrida",
+    "titulo": "GTA V Corrida",
+    "categoria": "pago",
+    "plataforma": "PS5",
+    "jogadores": "8–20 jogadores",
+    "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2816/mYn2ETBKFct26V9mJnZi4aSS.png",
+    "link": "https://store.playstation.com/pt-br/product/UP1004-PPSA03420_00-GTAVCROSSGENBUND"
+  },
+  {
+    "id": "worms-wmd",
+    "titulo": "Worms W.M.D",
+    "categoria": "pago",
+    "plataforma": "PS5",
+    "jogadores": "6 jogadores",
+    "imagem": "https://image.api.playstation.com/cdn/UP4064/CUSA04047_00/emovLjJkEJRqsJOg1KA0yvCfISII2IcG.jpg",
+    "link": "https://store.playstation.com/pt-br/product/UP4064-CUSA04047_00-WORMSWMD00000000"
+  },
+  {
+    "id": "pummel-party",
+    "titulo": "Pummel Party",
+    "categoria": "pago",
+    "plataforma": "PS5",
+    "jogadores": "8 jogadores",
+    "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1614/3fec0e86cd691974afe06ff2e7b2ff41a84beaa110d5e9c1.png",
+    "link": "https://store.playstation.com/pt-br/product/EP6957-CUSA46255_00-PUMMELPARTY00000"
+  },
+  {
+    "id": "golf-with-your-friends",
+    "titulo": "Golf With Your Friends",
+    "categoria": "pago",
+    "plataforma": "PS5",
+    "jogadores": "6 jogadores",
+    "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202209/1414/MsCVOIsqWBcp47W7IGtanWi8.jpg",
+    "link": "https://store.playstation.com/pt-br/product/EP4064-CUSA19284_00-GOLFWITHFRIENDS0"
+  },
+  {
+    "id": "the-texas-cs",
+    "titulo": "The Texas CS",
+    "categoria": "pago",
+    "plataforma": "Console/PC",
+    "jogadores": "7 jogadores",
+    "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2220/yuTZ36Hqqc7ZSvOeDiQ4rGm2.png",
+    "link": "https://store.playstation.com/pt-br/concept/10003632"
+  },
+  {
+    "id": "party-animals",
+    "titulo": "Party Animals",
+    "categoria": "pago",
+    "plataforma": "Console/PC",
+    "jogadores": "8–16 jogadores",
+    "imagem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1260320/header.jpg",
+    "link": "https://store.playstation.com/pt-br/concept/10006734"
+  },
+  {
+    "id": "monopoly",
+    "titulo": "MONOPOLY",
+    "categoria": "pago",
+    "plataforma": "Console/PC",
+    "jogadores": "6 jogadores",
+    "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2015/3c031e939d7f1116d7a2f56621a6a14093b8e8373e82f2be.jpg?w=440",
+    "link": "https://store.playstation.com/pt-br/concept/10012977"
+  },
+  {
+    "id": "deceive-inc",
+    "titulo": "Deceive Inc",
+    "categoria": "pago",
+    "plataforma": "Console/PC",
+    "jogadores": "12 jogadores",
+    "imagem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/820520/header.jpg",
+    "link": "https://store.playstation.com/pt-br/concept/10006323"
+  },
+  {
+    "id": "roblox",
+    "titulo": "Roblox",
+    "categoria": "gratis",
+    "plataforma": "Console/PC",
+    "jogadores": "6–10+ jogadores",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Roblox_player_icon_black.svg",
+    "link": "https://store.playstation.com/pt-br/concept/10008518"
+  },
+  {
+    "id": "deceit-2",
+    "titulo": "Deceit 2",
+    "categoria": "gratis",
+    "plataforma": "Console/PC",
+    "jogadores": "9 jogadores",
+    "imagem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2064870/header.jpg",
+    "link": "https://store.playstation.com/pt-br/product/EP5087-PPSA16580_00-DECEIT2000000000"
+  },
+  {
+    "id": "omega-strikers",
+    "titulo": "Omega Strikers",
+    "categoria": "gratis",
+    "plataforma": "Console/PC",
+    "jogadores": "6 jogadores",
+    "imagem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1869590/header.jpg",
+    "link": "https://store.playstation.com/pt-br/product/EP7533-PPSA13327_00-OMEGASTRIKERS000"
+  }
+]

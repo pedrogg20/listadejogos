@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Jogos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">PS</span>
+        <div>
+          <h1>Lista de Jogos</h1>
+          <p class="subtitle">Jogos pagos e grátis para jogar em grupo</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="search-box">
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Buscar jogo..."
+            aria-label="Buscar jogo"
+          />
+        </div>
+        <div class="filter-group" role="group" aria-label="Filtrar por plataforma">
+          <button type="button" class="filter-btn active" data-platform="all">Todos</button>
+          <button type="button" class="filter-btn" data-platform="PS5">PS5</button>
+          <button type="button" class="filter-btn" data-platform="Console/PC">Console/PC</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="games-section" aria-labelledby="heading-pagos">
+      <div class="section-header">
+        <h2 id="heading-pagos">Jogos Pagos</h2>
+        <span class="count-badge" id="count-pagos">0</span>
+      </div>
+      <div class="posts-list" id="list-pagos"></div>
+    </section>
+
+    <section class="games-section" aria-labelledby="heading-gratis">
+      <div class="section-header">
+        <h2 id="heading-gratis">Jogos Grátis</h2>
+        <span class="count-badge" id="count-gratis">0</span>
+      </div>
+      <div class="posts-list" id="list-gratis"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Lista de Jogos &bull; Links diretos para a PlayStation Store</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
