@@ -6,7 +6,7 @@
     "plataforma": "PS5",
     "jogadores": "8–20 jogadores",
     "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2816/mYn2ETBKFct26V9mJnZi4aSS.png",
-    "link": "https://store.playstation.com/pt-br/product/UP1004-PPSA03420_00-GTAVCROSSGENBUND"
+    "link": "https://store.playstation.com/pt-br/product/EP1004-PPSA01547_00-GTAVISTANDARD001"
   },
   {
     "id": "worms-wmd",
@@ -24,7 +24,7 @@
     "plataforma": "PS5",
     "jogadores": "8 jogadores",
     "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1614/3fec0e86cd691974afe06ff2e7b2ff41a84beaa110d5e9c1.png",
-    "link": "https://store.playstation.com/pt-br/product/EP6957-CUSA46255_00-PUMMELPARTY00000"
+    "link": "https://store.playstation.com/pt-br/product/UP5632-CUSA45939_00-0599681807973159"
   },
   {
     "id": "golf-with-your-friends",
@@ -32,17 +32,19 @@
     "categoria": "pago",
     "plataforma": "PS5",
     "jogadores": "6 jogadores",
-    "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202209/1414/MsCVOIsqWBcp47W7IGtanWi8.jpg",
-    "link": "https://store.playstation.com/pt-br/product/EP4064-CUSA19284_00-GOLFWITHFRIENDS0"
+    "imagem": "images/golf-with-your-friends.jpg",
+    "link": "https://store.playstation.com/pt-br/product/UP4064-CUSA17669_00-GOLFWYFRIENDS000"
   },
   {
     "id": "the-texas-cs",
-    "titulo": "The Texas CS",
+    "titulo": "Texas Chain Saw Massacre",
     "categoria": "pago",
     "plataforma": "Console/PC",
     "jogadores": "7 jogadores",
-    "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202206/2220/yuTZ36Hqqc7ZSvOeDiQ4rGm2.png",
-    "link": "https://store.playstation.com/pt-br/concept/10003632"
+    "imagem": "images/texas-chain-saw-massacre.jpg",
+    "link": "https://store.playstation.com/pt-br/concept/10003632",
+    "steamLink": "https://store.steampowered.com/app/1433140/The_Texas_Chain_Saw_Massacre/",
+    "xboxLink": "https://www.xbox.com/pt-BR/games/store/the-texas-chain-saw-massacre/9p9f54wdbgh6"
   },
   {
     "id": "party-animals",
@@ -51,16 +53,20 @@
     "plataforma": "Console/PC",
     "jogadores": "8–16 jogadores",
     "imagem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1260320/header.jpg",
-    "link": "https://store.playstation.com/pt-br/concept/10006734"
+    "link": "https://store.playstation.com/pt-br/product/HP6415-PPSA20635_00-0291765651398973",
+    "steamLink": "https://store.steampowered.com/app/1260320/Party_Animals/",
+    "xboxLink": "https://www.xbox.com/pt-BR/games/store/party-animals/9mz08rdq4dm1"
   },
   {
     "id": "monopoly",
-    "titulo": "MONOPOLY",
+    "titulo": "NEW MONOPOLY®",
     "categoria": "pago",
     "plataforma": "Console/PC",
     "jogadores": "6 jogadores",
     "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2015/3c031e939d7f1116d7a2f56621a6a14093b8e8373e82f2be.jpg?w=440",
-    "link": "https://store.playstation.com/pt-br/concept/10012977"
+    "link": "https://store.playstation.com/pt-br/product/EP0001-PPSA17419_00-GAME000000000000",
+    "steamLink": "https://store.steampowered.com/app/2929170/NEW_MONOPOLY/",
+    "xboxLink": "https://www.xbox.com/pt-BR/games/store/new-monopoly/9p8h220g3s4p"
   },
   {
     "id": "deceive-inc",
@@ -69,7 +75,21 @@
     "plataforma": "Console/PC",
     "jogadores": "12 jogadores",
     "imagem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/820520/header.jpg",
-    "link": "https://store.playstation.com/pt-br/concept/10006323"
+    "link": "https://store.playstation.com/pt-br/product/UP0115-PPSA05408_00-7962076650946286",
+    "steamLink": "https://store.steampowered.com/app/820520/Deceive_Inc/",
+    "epicLink": "https://store.epicgames.com/p/deceive-inc?lang=pt-BR",
+    "xboxLink": "https://www.xbox.com/pt-BR/games/store/deceive-inc/9nwrd9d8v6t5"
+  },
+  {
+    "id": "midnight-murder-club",
+    "titulo": "Midnight Murder Club",
+    "categoria": "pago",
+    "plataforma": "Console/PC",
+    "jogadores": "6 jogadores",
+    "imagem": "images/midnight-murder-club.jpg",
+    "link": "https://store.playstation.com/pt-br/product/UP9000-PPSA26676_00-MIDNIGHTMURDERCL",
+    "steamLink": "https://store.steampowered.com/app/2698870/Midnight_Murder_Club/",
+    "noXbox": true
   },
   {
     "id": "roblox",
@@ -78,7 +98,9 @@
     "plataforma": "Console/PC",
     "jogadores": "6–10+ jogadores",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Roblox_player_icon_black.svg",
-    "link": "https://store.playstation.com/pt-br/concept/10008518"
+    "link": "https://store.playstation.com/pt-br/product/UP1821-PPSA10990_00-1887411884729257",
+    "pcLink": "https://www.roblox.com/pt/download",
+    "xboxLink": "https://www.xbox.com/pt-BR/games/store/roblox-xbox/bq1tn1t79v9k"
   },
   {
     "id": "deceit-2",
@@ -87,15 +109,28 @@
     "plataforma": "Console/PC",
     "jogadores": "9 jogadores",
     "imagem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2064870/header.jpg",
-    "link": "https://store.playstation.com/pt-br/product/EP5087-PPSA16580_00-DECEIT2000000000"
+    "link": "https://store.playstation.com/pt-br/product/UP6733-PPSA15495_00-0892033872210896",
+    "steamLink": "https://store.steampowered.com/app/2064870/Deceit_2/",
+    "xboxLink": "https://www.xbox.com/pt-BR/games/store/deceit-2/9n9xndqb8cl1"
   },
   {
-    "id": "omega-strikers",
-    "titulo": "Omega Strikers",
+    "id": "dominoes-together",
+    "titulo": "Dominoes Together",
+    "categoria": "gratis",
+    "plataforma": "PS5",
+    "jogadores": "4 jogadores",
+    "imagem": "images/dominoes-together.jpg",
+    "link": "https://store.playstation.com/pt-br/product/UB0928-PPSA39473_00-0504652316776596"
+  },
+  {
+    "id": "neighbors-suburban-warfare",
+    "titulo": "NEIGHBORS: Suburban Warfare",
     "categoria": "gratis",
     "plataforma": "Console/PC",
-    "jogadores": "6 jogadores",
-    "imagem": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1869590/header.jpg",
-    "link": "https://store.playstation.com/pt-br/product/EP7533-PPSA13327_00-OMEGASTRIKERS000"
+    "jogadores": "8 jogadores",
+    "imagem": "images/neighbors-suburban-warfare.jpg",
+    "link": "https://store.playstation.com/pt-br/product/EP5996-PPSA33160_00-0444936797740787",
+    "steamLink": "https://store.steampowered.com/app/1732430/Neighbors_Suburban_Warfare/",
+    "xboxLink": "https://www.xbox.com/pt-BR/games/store/neighbors-suburban-warfare/9pb1chmgc0ls"
   }
 ]

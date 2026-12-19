@@ -13,6 +13,20 @@
   --shadow-hover: 0 6px 18px rgba(0, 67, 156, 0.12);
 }
 
+[data-theme="dark"] {
+  --ps-blue: #3b9eff;
+  --ps-blue-dark: #0070d1;
+  --bg-page: #0d1117;
+  --bg-card: #161b22;
+  --text-main: #e6edf3;
+  --text-muted: #8b949e;
+  --border-color: #30363d;
+  --tag-bg: #1f2d3d;
+  --tag-text: #79c0ff;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-hover: 0 6px 18px rgba(59, 158, 255, 0.18);
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -59,18 +73,10 @@ body {
   gap: 14px;
 }
 
-.brand-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, var(--ps-blue), var(--ps-blue-dark));
-  color: #ffffff;
-  font-weight: 800;
-  font-size: 1rem;
-  letter-spacing: 0.5px;
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
@@ -133,6 +139,26 @@ body {
   background-color: var(--ps-blue);
   border-color: var(--ps-blue);
   color: #ffffff;
+}
+
+.theme-toggle {
+  background: var(--bg-page);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 1rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s, transform 0.15s;
+}
+
+.theme-toggle:hover {
+  border-color: var(--ps-blue);
+  transform: scale(1.05);
 }
 
 .main-content {
@@ -282,6 +308,12 @@ body {
 .store-btn.xbox:hover {
   background-color: #107c10;
   border-color: #107c10;
+  color: #ffffff;
+}
+
+.store-btn.epic:hover {
+  background-color: #2a2a2a;
+  border-color: #2a2a2a;
   color: #ffffff;
 }
 

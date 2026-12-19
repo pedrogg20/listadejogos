@@ -10,6 +10,23 @@ const countPagos = document.getElementById('count-pagos');
 const countGratis = document.getElementById('count-gratis');
 const searchInput = document.getElementById('search-input');
 const filterButtons = document.querySelectorAll('.filter-btn');
+const themeToggle = document.getElementById('theme-toggle');
+
+function applyTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  themeToggle.textContent = theme === 'dark' ? '☀️' : '🌙';
+  localStorage.setItem('theme', theme);
+}
+
+const savedTheme =
+  localStorage.getItem('theme') ||
+  (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+applyTheme(savedTheme);
+
+themeToggle.addEventListener('click', () => {
+  const current = document.documentElement.getAttribute('data-theme');
+  applyTheme(current === 'dark' ? 'light' : 'dark');
+});
 
 function getInitials(title) {
   return title
@@ -70,19 +87,36 @@ function createGameCard(game) {
   const storeLinks = document.createElement('div');
   storeLinks.className = 'store-links';
 
-  const stores = [
-    { label: 'PS', cls: 'ps', url: game.link },
-    {
-      label: 'Steam',
+  const stores = [{ label: 'PS5', cls: 'ps', url: game.link }];
+
+  if (game.plataforma !== 'PS5') {
+    stores.push({
+      label: game.pcLink ? 'PC' : 'Steam',
       cls: 'steam',
-      url: `https://store.steampowered.com/search/?term=${encodeURIComponent(game.titulo)}`,
-    },
-    {
-      label: 'Xbox',
-      cls: 'xbox',
-      url: `https://www.xbox.com/pt-BR/search?q=${encodeURIComponent(game.titulo)}`,
-    },
-  ];
+      url:
+        game.pcLink ||
+        game.steamLink ||
+        `https://store.steampowered.com/search/?term=${encodeURIComponent(game.titulo)}`,
+    });
+
+    if (game.epicLink) {
+      stores.push({
+        label: 'EG',
+        cls: 'epic',
+        url: game.epicLink,
+      });
+    }
+
+    if (!game.noXbox) {
+      stores.push({
+        label: 'Xbox',
+        cls: 'xbox',
+        url:
+          game.xboxLink ||
+          `https://www.xbox.com/pt-BR/search?q=${encodeURIComponent(game.titulo)}`,
+      });
+    }
+  }
 
   stores.forEach((store) => {
     const btn = document.createElement('a');

@@ -42,4 +42,14 @@ Quando a IA faz uma pergunta pra eu responder, eu faço a seguinte estratégia, 
 Com relação as perguntas feitas por você, sugira a melhor recomendação para as 3 perguntas. Justificar as respostas.
 
 --
+ Agora execute commit, push e tag para o repositório no github
+ ---
+
+ Observe que as imagens exibidas não estão sendo exibidas corretamente, elas estão cortadas. Tome referência a exibição das imagens neste link https://store.playstation.com/pt-br/pages/latest/ inlcuindo o tamanho da imagem. Analise primeiro, não precisa alterar nanda
+ ---
+
+ Link:
+ (PS5)
+ (Steam)
+ (Xbox)
  
